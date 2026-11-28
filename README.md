@@ -1,75 +1,62 @@
-# CodeNova Internship – Task 1: Number Guessing Game
+# CodeNova Internship – Task 2: Personal Expense Tracker
 
 ## Project description
 
-A command-line Python game in which the computer selects a random number and the player tries to guess it within a limited number of attempts.
+A command-line Python application that lets users add, view, and delete expenses, stores records in a CSV file, and displays monthly category-wise spending summaries.
 
 ## Features
 
-* Three difficulty levels: Easy, Medium, and Hard
-* Random number generation
-* Higher/lower hints after each valid guess
-* Input validation for menu choices and guesses
-* Attempts counter
-* Option to play again
-
-## Difficulty levels
-
-|Level|Number range|Attempts|
-|-|-:|-:|
-|Easy|1–10|5|
-|Medium|1–50|7|
-|Hard|1–100|10|
+* Add expense records with date, category, description, and amount
+* View all saved expenses
+* Delete an expense using its ID
+* Calculate category-wise totals using a Python dictionary
+* Generate a monthly summary
+* Keep data between program runs using a CSV file
+* Validate dates, amounts, menu choices, and required categories
 
 ## Requirements
 
 * Python 3
-* No third-party libraries are required
+* No third-party packages required
 
 ## How to run
 
-1. Download or clone this repository.
-2. Open a terminal in the project folder.
-3. Run:
+Open a terminal in this folder and run:
 
 ```bash
-python number\_guessing\_game.py
+python expense\_tracker.py
 ```
 
-On some systems, use:
+On some systems, use `python3` instead of `python`.
 
-```bash
-python3 number\_guessing\_game.py
-```
+The `expenses.csv` file is created automatically when the first expense is saved.
 
-## How to play
+## CSV columns
 
-1. Select a difficulty by entering 1, 2, or 3.
-2. Enter a whole-number guess within the displayed range.
-3. Read the hint: too low or too high.
-4. Continue until you guess correctly or run out of attempts.
-5. Choose whether to play another round.
+`id`, `date`, `category`, `description`, `amount`
 
-## Input validation
+## Example
 
-* Invalid difficulty choices are rejected.
-* Non-numeric guesses are rejected.
-* Guesses outside the selected range are rejected.
-* Invalid guesses do not use an attempt.
+For November 2026:
+
+* Food: ₹350
+* Travel: ₹100
+* Total: ₹450
 
 ## Project structure
 
 ```text
-CodeNova-Task-1/
-├── number\_guessing\_game.py
+CodeNova-Task-2/
+├── expense\_tracker.py
+├── expenses.csv
 └── README.md
 ```
 
 ## Internship task
 
-CodeNova Virtual Internship Program – Python Programming, Month 1, Task 1: Number Guessing Game.
+CodeNova Virtual Internship Program – Python Programming, Month 1, Task 2: Personal Expense Tracker.
 
 ## Author
 
-P.nikhil sai.
+p.nikhil sai.
 
